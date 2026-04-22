@@ -1,0 +1,53 @@
+# ── Dependencies ──────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# ── Environment / Secrets (NEVER commit) ──────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+backend/.env
+backend/.env.local
+
+# ── Build Artifacts ───────────────────────────────────────────
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# ── User Data (stays local) ───────────────────────────────────
+uploads/**
+!uploads/.gitkeep
+backend/uploads/**
+!backend/uploads/.gitkeep
+vectorstore/**
+!vectorstore/.gitkeep
+backend/vectorstore/**
+!backend/vectorstore/.gitkeep
+
+# ── Logs ──────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── OS ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ── Editor ────────────────────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*.suo
+.vs/
+
+# ── Package manager ───────────────────────────────────────────
+.pnpm-store/
+.yarn/
